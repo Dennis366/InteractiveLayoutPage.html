@@ -6,7 +6,7 @@ It displays natural environments such as mountains, ocean, and forest using imag
 
 
 
----
+
 
 ## Features
 - 3 images displayed in a horizontal layout using Flexbox
@@ -23,7 +23,7 @@ It displays natural environments such as mountains, ocean, and forest using imag
 
 
 
----
+
 
 ## How to Run the Project
 1. Download the HTML file
